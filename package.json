@@ -1,8 +1,8 @@
 {
   "name": "@babylonjsmarket/create-arcade",
-  "version": "2.2.2",
+  "version": "2.3.0",
   "type": "module",
-  "description": "Thin forwarder so `npm create @babylonjsmarket/arcade` runs the scaffolder shipped inside @babylonjsmarket/arcade.",
+  "description": "Thin forwarder so `npm create @babylonjsmarket/arcade` runs the newest scaffolder shipped inside @babylonjsmarket/arcade.",
   "bin": {
     "create-arcade": "index.js"
   },
@@ -29,7 +29,6 @@
     "url": "https://github.com/babylonjsmarket/create-arcade/issues"
   },
   "dependencies": {
-    "@babylonjsmarket/arcade": "*",
     "cross-spawn": "^7.0.6"
   },
   "devDependencies": {
